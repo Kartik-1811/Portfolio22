@@ -2,22 +2,24 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
-    <title>Kartik Kukdeja | Data Scientist Portfolio</title>
+    <title>Kartik Kukdeja | Data Scientist & Analyst Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <style>
         :root {
-            --bg: #050816;
-            --bg-alt: #0b1020;
+            --bg: #020617;
+            --bg-alt: #020817;
             --accent: #4ade80;
-            --accent-soft: rgba(74, 222, 128, 0.15);
             --accent-strong: #22c55e;
-            --text: #f9fafb;
+            --accent-soft: rgba(74, 222, 128, 0.14);
+            --text: #e5e7eb;
             --muted: #9ca3af;
-            --card: #050816;
-            --border: rgba(148, 163, 184, 0.25);
+            --card: #020617;
+            --border: rgba(148, 163, 184, 0.35);
             --danger: #fb7185;
-            --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.75);
-            --radius-xl: 1.5rem;
+            --radius: 1.25rem;
+            --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.85);
             --transition-fast: 0.25s ease;
             --transition-med: 0.4s ease;
         }
@@ -29,8 +31,8 @@
 
         body {
             margin: 0;
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            background: radial-gradient(circle at top, #111827 0, #020617 45%, #000 100%);
+            font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: radial-gradient(circle at top, #020617 0, #000 60%, #000 100%);
             color: var(--text);
         }
 
@@ -51,19 +53,36 @@
             flex-direction: column;
         }
 
+        main {
+            flex: 1;
+        }
+
+        section {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 3rem 1.25rem;
+        }
+
+        @media (min-width: 1024px) {
+            section {
+                padding: 4rem 1.25rem;
+            }
+        }
+
+        /* Header / Nav */
         header {
             position: sticky;
             top: 0;
             z-index: 40;
-            backdrop-filter: blur(18px);
-            background: linear-gradient(to bottom, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.4), transparent);
-            border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+            backdrop-filter: blur(16px);
+            background: linear-gradient(to bottom, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.5), transparent);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.35);
         }
 
         .nav {
             max-width: 1120px;
             margin: 0 auto;
-            padding: 0.75rem 1.25rem;
+            padding: 0.8rem 1.25rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -73,21 +92,20 @@
         .nav-left {
             display: flex;
             align-items: center;
-            gap: 0.75rem;
+            gap: 0.6rem;
         }
 
         .logo-circle {
-            width: 38px;
-            height: 38px;
+            width: 36px;
+            height: 36px;
             border-radius: 999px;
             background: radial-gradient(circle at 30% 20%, #4ade80, #22c55e 40%, #0ea5e9 100%);
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 0 30px rgba(74, 222, 128, 0.65);
             font-weight: 700;
-            font-size: 1.1rem;
-            letter-spacing: 0.03em;
+            font-size: 1rem;
+            box-shadow: 0 0 30px rgba(74, 222, 128, 0.7);
         }
 
         .nav-title {
@@ -98,7 +116,7 @@
 
         .nav-title span:first-child {
             font-weight: 600;
-            font-size: 0.98rem;
+            font-size: 0.95rem;
         }
 
         .nav-title span:last-child {
@@ -108,9 +126,9 @@
 
         .nav-links {
             display: flex;
-            gap: 1.25rem;
             align-items: center;
-            font-size: 0.9rem;
+            gap: 1.25rem;
+            font-size: 0.88rem;
         }
 
         .nav-links a {
@@ -139,51 +157,10 @@
             width: 100%;
         }
 
-        .nav-cta {
-            display: none;
-        }
-
-        @media (min-width: 768px) {
-            .nav-cta {
-                display: inline-flex;
-                align-items: center;
-                gap: 0.35rem;
-                padding: 0.45rem 0.9rem;
-                font-size: 0.8rem;
-                border-radius: 999px;
-                border: 1px solid rgba(148, 163, 184, 0.4);
-                background: radial-gradient(circle at 0 0, rgba(45, 212, 191, 0.2), rgba(15, 23, 42, 0.9));
-                cursor: pointer;
-                transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
-            }
-
-            .nav-cta:hover {
-                background: radial-gradient(circle at 100% 0, rgba(74, 222, 128, 0.3), rgba(15, 23, 42, 0.95));
-                transform: translateY(-1px);
-                box-shadow: 0 10px 30px rgba(15, 23, 42, 0.75);
-            }
-        }
-
-        main {
-            flex: 1;
-        }
-
-        section {
-            max-width: 1120px;
-            margin: 0 auto;
-            padding: 3rem 1.25rem;
-        }
-
-        @media (min-width: 1024px) {
-            section {
-                padding: 4rem 1.25rem;
-            }
-        }
-
         /* Hero */
         .hero {
             display: grid;
-            grid-template-columns: minmax(0, 1.35fr);
+            grid-template-columns: minmax(0, 1.5fr);
             gap: 2.5rem;
             align-items: center;
             padding-top: 2.5rem;
@@ -191,18 +168,18 @@
 
         @media (min-width: 900px) {
             .hero {
-                grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+                grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
             }
         }
 
         .hero-kicker {
-            font-size: 0.85rem;
-            letter-spacing: 0.16em;
+            font-size: 0.78rem;
             text-transform: uppercase;
+            letter-spacing: 0.16em;
             color: var(--muted);
             display: inline-flex;
             align-items: center;
-            gap: 0.5rem;
+            gap: 0.45rem;
             margin-bottom: 0.75rem;
         }
 
@@ -211,14 +188,13 @@
             height: 7px;
             border-radius: 999px;
             background: var(--accent);
-            box-shadow: 0 0 18px rgba(74, 222, 128, 0.9);
+            box-shadow: 0 0 16px rgba(74, 222, 128, 0.9);
         }
 
         .hero-title {
-            font-size: clamp(2rem, 3.1vw, 2.6rem);
-            line-height: 1.1;
+            font-size: clamp(2rem, 3.1vw, 2.8rem);
             margin: 0 0 0.6rem;
-            letter-spacing: 0.02em;
+            line-height: 1.1;
         }
 
         .hero-title span {
@@ -229,26 +205,20 @@
         }
 
         .hero-subtitle {
-            font-size: 1.02rem;
+            font-size: 0.98rem;
             color: var(--muted);
-            max-width: 540px;
-            margin-bottom: 1.4rem;
+            max-width: 580px;
+            margin-bottom: 1.2rem;
         }
 
         .typed-line {
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--accent);
-            font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
-                "Liberation Mono", "Courier New", monospace;
-            display: flex;
-            align-items: center;
-            gap: 0.25rem;
-            margin-bottom: 1.4rem;
-        }
-
-        .typed-line span {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
+                monospace;
+            margin-bottom: 1.35rem;
             border-right: 2px solid var(--accent);
-            padding-right: 3px;
+            padding-right: 4px;
             white-space: nowrap;
             overflow: hidden;
         }
@@ -257,43 +227,42 @@
             display: flex;
             flex-wrap: wrap;
             gap: 0.75rem;
-            align-items: center;
         }
 
         .btn {
             border-radius: 999px;
-            padding: 0.65rem 1.35rem;
-            font-size: 0.9rem;
+            padding: 0.6rem 1.4rem;
+            font-size: 0.88rem;
             border: 1px solid transparent;
             display: inline-flex;
             align-items: center;
             gap: 0.4rem;
             cursor: pointer;
-            transition: background var(--transition-fast), color var(--transition-fast),
-                transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+            transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast),
+                color var(--transition-fast), border-color var(--transition-fast);
         }
 
         .btn-primary {
             background-image: linear-gradient(120deg, #22c55e, #16a34a);
-            color: #022c22;
+            color: #052e16;
             font-weight: 600;
-            box-shadow: 0 16px 40px rgba(22, 163, 74, 0.45);
+            box-shadow: 0 16px 40px rgba(22, 163, 74, 0.55);
         }
 
         .btn-primary:hover {
             transform: translateY(-2px);
-            box-shadow: 0 20px 55px rgba(22, 163, 74, 0.65);
+            box-shadow: 0 22px 55px rgba(22, 163, 74, 0.75);
         }
 
         .btn-outline {
-            border-color: rgba(148, 163, 184, 0.6);
+            border-color: rgba(148, 163, 184, 0.7);
             color: var(--muted);
-            background: rgba(15, 23, 42, 0.6);
+            background: rgba(15, 23, 42, 0.8);
         }
 
         .btn-outline:hover {
             color: var(--text);
-            background: radial-gradient(circle at top left, rgba(148, 163, 184, 0.25), rgba(15, 23, 42, 0.9));
+            background: radial-gradient(circle at top left, rgba(148, 163, 184, 0.25), rgba(15, 23, 42, 0.95));
             transform: translateY(-1px);
         }
 
@@ -319,8 +288,10 @@
             color: #6b7280;
         }
 
-        .hero-meta-value {
-            font-weight: 500;
+        .hero-meta-value a {
+            color: var(--accent);
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
         }
 
         .hero-right {
@@ -337,41 +308,32 @@
             position: relative;
             width: min(280px, 65vw);
             border-radius: 1.75rem;
-            padding: 0.8rem;
-            background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.3), rgba(15, 23, 42, 0.98));
-            box-shadow: 0 22px 60px rgba(15, 23, 42, 0.95);
+            padding: 0.9rem;
+            background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.26), rgba(15, 23, 42, 0.98));
+            box-shadow: 0 24px 60px rgba(15, 23, 42, 0.98);
             overflow: hidden;
         }
 
         .avatar-inner {
-            border-radius: 1.25rem;
-            background: radial-gradient(circle at 50% 0, #020617, #020617 45%, #020617);
-            border: 1px solid rgba(148, 163, 184, 0.3);
-            padding: 1.4rem 1.4rem 1.6rem;
+            border-radius: 1.4rem;
+            background: radial-gradient(circle at 50% 0, #020617 0, #020617 45%, #020617 100%);
+            border: 1px solid rgba(148, 163, 184, 0.4);
+            padding: 1.4rem 1.2rem 1.5rem;
             position: relative;
             overflow: hidden;
-        }
-
-        .avatar-glow {
-            position: absolute;
-            inset: -40%;
-            background: radial-gradient(circle at 10% 0, rgba(56, 189, 248, 0.25), transparent 55%),
-                        radial-gradient(circle at 90% 100%, rgba(74, 222, 128, 0.24), transparent 55%);
-            opacity: 0.65;
-            pointer-events: none;
         }
 
         .avatar-img-wrap {
             position: relative;
             border-radius: 999px;
-            border: 2px solid rgba(74, 222, 128, 0.7);
+            border: 2px solid rgba(74, 222, 128, 0.8);
             padding: 4px;
             width: 150px;
             height: 150px;
             margin: 0 auto 1rem;
             background: radial-gradient(circle at 30% 20%, rgba(74, 222, 128, 0.3), rgba(15, 23, 42, 1));
             overflow: hidden;
-            box-shadow: 0 18px 38px rgba(15, 23, 42, 0.85);
+            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
         }
 
         .avatar-img {
@@ -404,11 +366,10 @@
         }
 
         .pill {
-            padding: 0.3rem 0.65rem;
+            padding: 0.28rem 0.7rem;
             border-radius: 999px;
-            background: rgba(15, 23, 42, 0.9);
-            border: 1px solid rgba(148, 163, 184, 0.45);
-            color: #e5e7eb;
+            background: rgba(15, 23, 42, 0.98);
+            border: 1px solid rgba(148, 163, 184, 0.5);
         }
 
         .badge-floating {
@@ -418,12 +379,13 @@
             font-size: 0.7rem;
             padding: 0.35rem 0.7rem;
             border-radius: 999px;
-            background: rgba(15, 23, 42, 0.92);
-            border: 1px solid rgba(74, 222, 128, 0.6);
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(74, 222, 128, 0.7);
             color: var(--accent);
             display: inline-flex;
             align-items: center;
-            gap: 0.3rem;
+            gap: 0.25rem;
+            animation: float 6s ease-in-out infinite;
         }
 
         .badge-dot {
@@ -436,26 +398,26 @@
 
         /* Section titles */
         .section-heading {
-            margin-bottom: 1.75rem;
+            margin-bottom: 1.6rem;
         }
 
         .section-kicker {
-            font-size: 0.8rem;
-            letter-spacing: 0.16em;
+            font-size: 0.78rem;
             text-transform: uppercase;
+            letter-spacing: 0.16em;
             color: var(--muted);
             margin-bottom: 0.25rem;
         }
 
         .section-title {
-            font-size: 1.45rem;
+            font-size: 1.6rem;
             margin: 0;
         }
 
         .section-subtitle {
             font-size: 0.9rem;
             color: var(--muted);
-            max-width: 560px;
+            max-width: 580px;
             margin-top: 0.25rem;
         }
 
@@ -484,8 +446,8 @@
 
         .about-facts {
             display: grid;
-            gap: 0.75rem;
-            margin-top: 1.25rem;
+            gap: 0.8rem;
+            margin-top: 1.2rem;
         }
 
         @media (min-width: 540px) {
@@ -495,12 +457,11 @@
         }
 
         .fact-card {
-            padding: 0.8rem 0.9rem;
+            padding: 0.9rem 1rem;
             border-radius: 0.9rem;
-            background: rgba(15, 23, 42, 0.95);
-            border: 1px solid rgba(148, 163, 184, 0.3);
-            font-size: 0.78rem;
-            color: var(--muted);
+            background: rgba(15, 23, 42, 0.98);
+            border: 1px solid rgba(148, 163, 184, 0.4);
+            font-size: 0.8rem;
         }
 
         .fact-label {
@@ -519,22 +480,22 @@
         .chip-row {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.35rem;
-            margin-top: 0.4rem;
+            gap: 0.4rem;
+            margin-top: 0.3rem;
         }
 
         .chip {
             font-size: 0.7rem;
-            padding: 0.25rem 0.6rem;
+            padding: 0.25rem 0.65rem;
             border-radius: 999px;
-            border: 1px solid rgba(148, 163, 184, 0.4);
-            background: rgba(15, 23, 42, 0.95);
+            border: 1px solid rgba(148, 163, 184, 0.5);
+            background: rgba(15, 23, 42, 0.97);
         }
 
         /* Skills */
         .skills-grid {
             display: grid;
-            gap: 1.1rem;
+            gap: 1rem;
         }
 
         @media (min-width: 768px) {
@@ -546,19 +507,18 @@
         .skill-card {
             padding: 1rem;
             border-radius: 1rem;
-            background: rgba(15, 23, 42, 0.95);
-            border: 1px solid rgba(148, 163, 184, 0.3);
-            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.9);
+            background: rgba(15, 23, 42, 0.98);
+            border: 1px solid rgba(148, 163, 184, 0.4);
+            box-shadow: 0 16px 45px rgba(15, 23, 42, 0.95);
             font-size: 0.85rem;
         }
 
         .skill-title {
             font-size: 0.9rem;
             margin-bottom: 0.4rem;
-            color: #e5e7eb;
             display: flex;
             align-items: center;
-            gap: 0.35rem;
+            gap: 0.3rem;
         }
 
         .skill-title-dot {
@@ -571,18 +531,18 @@
         .skill-list {
             list-style: none;
             padding: 0;
-            margin: 0.35rem 0 0;
+            margin: 0;
             color: var(--muted);
         }
 
         .skill-list li {
-            margin-bottom: 0.15rem;
+            margin-bottom: 0.18rem;
         }
 
         /* Projects */
         .project-grid {
             display: grid;
-            gap: 1.5rem;
+            gap: 1.6rem;
         }
 
         @media (min-width: 768px) {
@@ -593,106 +553,92 @@
 
         .project-card {
             position: relative;
-            border-radius: var(--radius-xl);
-            background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.16), rgba(15, 23, 42, 1));
+            border-radius: 1.4rem;
+            background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.24), rgba(15, 23, 42, 1));
             border: 1px solid rgba(148, 163, 184, 0.4);
             overflow: hidden;
             box-shadow: var(--shadow-soft);
-            transform-origin: center;
-            transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-med), background var(--transition-med);
+            padding: 1.15rem 1.15rem 1.2rem;
+            transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-med),
+                background var(--transition-med);
         }
 
         .project-card:hover {
             transform: translateY(-8px) scale(1.01);
-            box-shadow: 0 30px 70px rgba(15, 23, 42, 0.95);
-            border-color: rgba(74, 222, 128, 0.7);
-            background: radial-gradient(circle at 100% 0, rgba(74, 222, 128, 0.16), rgba(15, 23, 42, 1));
-        }
-
-        .project-inner {
-            padding: 1.1rem 1.1rem 1.1rem;
-            position: relative;
-            z-index: 1;
+            box-shadow: 0 30px 70px rgba(15, 23, 42, 0.98);
+            border-color: rgba(74, 222, 128, 0.8);
+            background: radial-gradient(circle at 100% 0, rgba(74, 222, 128, 0.18), rgba(15, 23, 42, 1));
         }
 
         .project-tag-row {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 0.4rem;
             font-size: 0.72rem;
             text-transform: uppercase;
-            letter-spacing: 0.16em;
-            color: #9ca3af;
+            letter-spacing: 0.14em;
+            color: var(--muted);
+            margin-bottom: 0.35rem;
         }
 
         .project-tag-pill {
-            padding: 0.15rem 0.5rem;
+            padding: 0.16rem 0.55rem;
             border-radius: 999px;
-            border: 1px solid rgba(148, 163, 184, 0.5);
-            font-size: 0.7rem;
+            border: 1px solid rgba(148, 163, 184, 0.7);
         }
 
         .project-title {
             font-size: 1rem;
-            margin: 0.25rem 0 0.35rem;
+            margin: 0.25rem 0 0.3rem;
         }
 
         .project-tech {
-            font-size: 0.72rem;
+            font-size: 0.74rem;
             color: var(--accent);
-            margin-bottom: 0.35rem;
+            margin-bottom: 0.4rem;
         }
 
         .project-desc {
             font-size: 0.82rem;
             color: #d1d5db;
-            margin-bottom: 0.75rem;
+            margin-bottom: 0.85rem;
         }
 
         .project-actions {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.5rem;
+            gap: 0.55rem;
         }
 
         .btn-live {
             flex: 1 1 auto;
             justify-content: center;
             border-radius: 999px;
-            position: relative;
-            overflow: hidden;
             border: 0;
-            padding: 0.55rem 0.8rem;
+            padding: 0.52rem 0.9rem;
             font-size: 0.8rem;
             font-weight: 600;
             color: #022c22;
             background-image: linear-gradient(120deg, #4ade80, #22c55e, #a3e635);
-            box-shadow: 0 16px 40px rgba(34, 197, 94, 0.6);
+            box-shadow: 0 16px 45px rgba(34, 197, 94, 0.75);
             text-transform: uppercase;
             letter-spacing: 0.08em;
-        }
-
-        .btn-live::after {
-            content: "LIVE";
-            font-size: 0.65rem;
-            margin-left: 0.25rem;
-            opacity: 0.9;
+            animation: pulseGlow 2.8s infinite;
         }
 
         .btn-live:hover {
             transform: translateY(-2px);
-            box-shadow: 0 20px 55px rgba(34, 197, 94, 0.85);
+            box-shadow: 0 20px 55px rgba(34, 197, 94, 0.95);
         }
 
         .btn-secondary {
             flex: 0 0 auto;
             font-size: 0.8rem;
-            padding: 0.55rem 0.8rem;
+            padding: 0.5rem 0.9rem;
             border-radius: 999px;
-            border: 1px solid rgba(148, 163, 184, 0.7);
+            border: 1px solid rgba(148, 163, 184, 0.8);
             color: var(--muted);
-            background: rgba(15, 23, 42, 0.8);
+            background: rgba(15, 23, 42, 0.96);
         }
 
         .btn-secondary:hover {
@@ -701,25 +647,10 @@
             transform: translateY(-1px);
         }
 
-        .project-ribbon {
-            position: absolute;
-            top: 0.85rem;
-            right: -2.4rem;
-            transform: rotate(35deg);
-            background: rgba(15, 23, 42, 0.9);
-            color: var(--accent);
-            font-size: 0.65rem;
-            text-transform: uppercase;
-            letter-spacing: 0.16em;
-            padding: 0.25rem 2.8rem;
-            border-top: 1px solid rgba(74, 222, 128, 0.8);
-            border-bottom: 1px solid rgba(74, 222, 128, 0.8);
-        }
-
-        /* Education */
+        /* Education & Certifications */
         .edu-grid {
             display: grid;
-            gap: 1rem;
+            gap: 1.1rem;
         }
 
         @media (min-width: 768px) {
@@ -731,16 +662,15 @@
         .edu-card {
             padding: 1rem;
             border-radius: 1rem;
-            background: rgba(15, 23, 42, 0.95);
-            border: 1px solid rgba(148, 163, 184, 0.3);
-            box-shadow: 0 16px 45px rgba(15, 23, 42, 0.9);
+            background: rgba(15, 23, 42, 0.97);
+            border: 1px solid rgba(148, 163, 184, 0.4);
             font-size: 0.85rem;
+            box-shadow: 0 16px 40px rgba(15, 23, 42, 0.9);
         }
 
         .edu-title {
             font-size: 0.95rem;
-            margin-bottom: 0.2rem;
-            color: #e5e7eb;
+            margin-bottom: 0.25rem;
         }
 
         .edu-inst {
@@ -754,10 +684,20 @@
             color: #9ca3af;
         }
 
-        /* Contact */
+        .cert-list {
+            margin-top: 0.35rem;
+            font-size: 0.8rem;
+            color: #e5e7eb;
+        }
+
+        .cert-list li {
+            margin-bottom: 0.2rem;
+        }
+
+        /* Contact & Interests */
         .contact-grid {
             display: grid;
-            gap: 1.5rem;
+            gap: 1.6rem;
         }
 
         @media (min-width: 768px) {
@@ -767,18 +707,17 @@
         }
 
         .contact-card {
-            padding: 1.25rem 1.25rem 1.4rem;
+            padding: 1.25rem 1.25rem 1.5rem;
             border-radius: 1.4rem;
             background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.18), rgba(15, 23, 42, 1));
-            border: 1px solid rgba(148, 163, 184, 0.5);
-            box-shadow: 0 20px 55px rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.55);
+            box-shadow: 0 20px 55px rgba(15, 23, 42, 0.95);
             font-size: 0.9rem;
         }
 
         .contact-row {
-            display: flex;
-            flex-direction: column;
-            gap: 0.6rem;
+            display: grid;
+            gap: 0.7rem;
             margin-top: 0.8rem;
         }
 
@@ -787,10 +726,10 @@
             justify-content: space-between;
             align-items: center;
             gap: 0.5rem;
-            padding: 0.5rem 0.55rem;
+            padding: 0.55rem 0.65rem;
             border-radius: 0.9rem;
-            background: rgba(15, 23, 42, 0.9);
-            border: 1px solid rgba(148, 163, 184, 0.4);
+            background: rgba(15, 23, 42, 0.96);
+            border: 1px solid rgba(148, 163, 184, 0.5);
             font-size: 0.8rem;
         }
 
@@ -800,39 +739,38 @@
         }
 
         .contact-value {
-            font-size: 0.82rem;
+            font-size: 0.83rem;
             color: #e5e7eb;
         }
 
+        .contact-value a {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
         .contact-link-btn {
-            font-size: 0.75rem;
+            font-size: 0.76rem;
             padding: 0.3rem 0.7rem;
             border-radius: 999px;
             border: 0;
-            background: rgba(34, 197, 94, 0.14);
+            background: rgba(34, 197, 94, 0.15);
             color: var(--accent);
             text-transform: uppercase;
             letter-spacing: 0.12em;
         }
 
-        .contact-note {
-            font-size: 0.78rem;
-            color: var(--muted);
-            margin-top: 0.8rem;
-        }
-
         .contact-mini {
-            padding: 1rem;
+            padding: 1.1rem;
             border-radius: 1.1rem;
-            background: rgba(15, 23, 42, 0.96);
-            border: 1px dashed rgba(148, 163, 184, 0.6);
-            font-size: 0.8rem;
-            color: #d1d5db;
+            background: rgba(15, 23, 42, 0.98);
+            border: 1px dashed rgba(148, 163, 184, 0.7);
+            font-size: 0.82rem;
+            color: #e5e7eb;
         }
 
         .contact-mini ul {
             padding-left: 1.1rem;
-            margin: 0.3rem 0 0;
+            margin: 0.4rem 0 0;
         }
 
         .contact-mini li {
@@ -840,7 +778,7 @@
         }
 
         footer {
-            border-top: 1px solid rgba(148, 163, 184, 0.3);
+            border-top: 1px solid rgba(148, 163, 184, 0.35);
             padding: 1.2rem 1.25rem 1.6rem;
             font-size: 0.78rem;
             color: var(--muted);
@@ -856,15 +794,10 @@
             justify-content: space-between;
         }
 
-        footer .footer-links {
-            display: flex;
-            gap: 0.75rem;
-        }
-
-        /* Animations & reveal */
+        /* Animations */
         @keyframes pulseGlow {
             0% {
-                box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.5);
+                box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.55);
             }
             70% {
                 box-shadow: 0 0 0 14px rgba(74, 222, 128, 0);
@@ -886,17 +819,9 @@
             }
         }
 
-        .badge-floating {
-            animation: float 6s ease-in-out infinite;
-        }
-
-        .btn-live {
-            animation: pulseGlow 2.8s infinite;
-        }
-
         .reveal {
             opacity: 0;
-            transform: translateY(30px);
+            transform: translateY(32px);
             transition: opacity 0.6s ease, transform 0.6s ease;
         }
 
@@ -905,7 +830,6 @@
             transform: translateY(0);
         }
 
-        /* Utility */
         .muted {
             color: var(--muted);
         }
@@ -914,18 +838,24 @@
             color: var(--accent);
             font-weight: 500;
         }
+
+        @media (max-width: 640px) {
+            .nav-links {
+                display: none;
+            }
+        }
     </style>
 </head>
 <body>
 <div class="page">
-    <!-- Header / Nav -->
+    <!-- Header -->
     <header>
         <div class="nav">
             <div class="nav-left">
                 <div class="logo-circle">K</div>
                 <div class="nav-title">
                     <span>Kartik Kukdeja</span>
-                    <span>Data Scientist • Fresher</span>
+                    <span>Aspiring Data Scientist & Analyst</span>
                 </div>
             </div>
             <nav class="nav-links">
@@ -935,9 +865,6 @@
                 <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <a href="mailto:kartikmbkukdeja18@gmail.com" class="nav-cta">
-                Let’s talk
-            </a>
         </div>
     </header>
 
@@ -948,30 +875,25 @@
                 <div class="hero-left reveal">
                     <div class="hero-kicker">
                         <span class="hero-kicker-dot"></span>
-                        <span>Open to Data Roles</span>
+                        <span>Open to Data Science & Analytics Roles</span>
                     </div>
                     <h1 class="hero-title">
-                        Hi, I'm <span>Kartik</span> — an aspiring Data Scientist.
+                        Hi, I'm <span>Kartik</span> — Aspiring Data Scientist & Analyst.
                     </h1>
                     <p class="hero-subtitle">
-                        B.Com graduate with hands-on projects in machine learning, Python, SQL, R, and data visualization.
-                        I enjoy turning raw data into clear, actionable insights and building end-to-end ML solutions.
+                        Entry-level Data Scientist and Analyst with hands-on experience building ML web applications using
+                        Python, Flask, Pandas and regression/classification models. Skilled in feature engineering, EDA, data cleaning,
+                        data processing and visualization using Matplotlib, Seaborn and Power BI. Proficient in SQL for analysis,
+                        dashboarding, and generating actionable insights.
                     </p>
-
-                    <div class="typed-line">
-                        <span id="typed-text"></span>
-                    </div>
+                    <div class="typed-line" id="typed-line"></div>
 
                     <div class="hero-actions">
-                        <a href="#projects" class="btn btn-primary">
-                            View Data Projects
-                        </a>
-                        <a href="https://www.linkedin.com/in/kartik-kukdeja-810a15221" target="_blank"
-                           rel="noopener noreferrer" class="btn btn-outline">
+                        <a href="#projects" class="btn btn-primary">View Data Projects</a>
+                        <a href="https://www.linkedin.com/in/kartik-kukdeja-810a15221" target="_blank" class="btn btn-outline">
                             LinkedIn Profile
                         </a>
-                        <a href="https://github.com/Kartik-1811" target="_blank"
-                           rel="noopener noreferrer" class="btn btn-outline">
+                        <a href="https://github.com/Kartik-1811" target="_blank" class="btn btn-outline">
                             GitHub Profile
                         </a>
                     </div>
@@ -979,11 +901,15 @@
                     <div class="hero-meta">
                         <div class="hero-meta-group">
                             <div class="hero-meta-label">Email</div>
-                            <div class="hero-meta-value">kartikmbkukdeja18@gmail.com</div>
+                            <div class="hero-meta-value">
+                                <a href="mailto:kartikmbkukdeja18@gmail.com">kartikmbkukdeja18@gmail.com</a>
+                            </div>
                         </div>
                         <div class="hero-meta-group">
                             <div class="hero-meta-label">Phone</div>
-                            <div class="hero-meta-value">+91 80100 96145</div>
+                            <div class="hero-meta-value">
+                                <a href="tel:+918010096145">+91 80100 96145</a>
+                            </div>
                         </div>
                         <div class="hero-meta-group">
                             <div class="hero-meta-label">Location</div>
@@ -995,23 +921,20 @@
                 <div class="hero-right reveal">
                     <div class="avatar-card">
                         <div class="avatar-inner">
-                            <div class="avatar-glow"></div>
                             <div class="badge-floating">
                                 <span class="badge-dot"></span>
-                                <span>Actively seeking</span>
+                                <span>Actively Seeking</span>
                             </div>
                             <div class="avatar-img-wrap">
-                                <!-- Your profile image -->
-                                <img src="profile_pic.png" alt="Profile photo of Kartik Kukdeja"
-                                     class="avatar-img" />
+                                <img src="profile_pic.png" alt="Profile photo of Kartik Kukdeja" class="avatar-img" />
                             </div>
                             <div class="avatar-name">Kartik Kukdeja</div>
-                            <div class="avatar-role">Data Scientist (Fresher)</div>
+                            <div class="avatar-role">Aspiring Data Scientist & Analyst</div>
                             <div class="avatar-pills">
                                 <span class="pill">Python</span>
                                 <span class="pill">SQL</span>
                                 <span class="pill">R</span>
-                                <span class="pill">Machine Learning</span>
+                                <span class="pill">ML & GenAI</span>
                             </div>
                         </div>
                     </div>
@@ -1025,65 +948,59 @@
                 <div class="section-kicker">About</div>
                 <h2 class="section-title">Who I am as a Data Professional</h2>
                 <p class="section-subtitle">
-                    I love using data, logic, and code to solve real-world problems and build products
-                    that people can actually interact with.
+                    A commerce graduate who shifted into data, combining business understanding with hands-on experience in machine learning and analytics.
                 </p>
             </div>
             <div class="about-grid">
                 <div class="about-text reveal">
                     <p>
-                        I’m a <span class="about-highlight">B.Com graduate and aspiring Data Scientist</span> with
-                        practical experience in Python, SQL, R, Prompt Engineering, and Matplotlib.
-                        I’ve built end-to-end projects that go from data preparation all the way
-                        to interactive web apps using Flask.
+                        I’m an <span class="about-highlight">Aspiring Data Scientist and Analyst</span> with
+                        a Bachelor of Commerce and a dedicated Data Science course. I enjoy working end-to-end:
+                        from understanding the problem and preparing data, to building models and deploying them as web apps.
                     </p>
                     <p>
-                        My strengths are <span class="about-highlight">data cleaning, visualization, and
-                        extracting actionable insights</span> from structured data.
-                        I enjoy experimenting with models, understanding why they work, and
-                        presenting the results in a simple, business-friendly way.
+                        My strengths lie in <span class="about-highlight">Exploratory Data Analysis (EDA), feature engineering,
+                        data cleaning, visualization, and SQL-based analysis</span>. I’ve built and deployed ML and GenAI applications
+                        using Python, Flask, and Google Gemini API, and I love turning raw data into clear, actionable insights.
                     </p>
                     <p>
-                        I’m currently looking for opportunities in <span class="highlight">Data Science,
-                        Data Analysis, and ML Engineering</span> where I can learn from experienced teams
-                        and contribute by shipping real solutions.
+                        I’m currently looking for opportunities in <span class="highlight">Data Science, Data Analysis,
+                        and ML/AI application development</span> where I can learn from experienced teams and contribute from day one.
                     </p>
 
                     <div class="about-facts">
                         <div class="fact-card">
                             <div class="fact-label">Education</div>
-                            <div class="fact-value">Bachelors in Commerce</div>
-                            <div class="muted">Jalna Education Society R. G. Bagdia Arts, S. B. Lakhotia
-                                Commerce and R. Bezonji Science College, Jalna
+                            <div class="fact-value">Bachelor of Commerce (B.Com)</div>
+                            <div class="muted">
+                                Jalna Education Society R. G. Bagdia Arts, S. B. Lakhotia Commerce and R. Bezonji Science College, Jalna
                             </div>
-                            <div class="muted" style="margin-top:0.3rem;">CGPA: 7.62</div>
                         </div>
                         <div class="fact-card">
-                            <div class="fact-label">Core Skills</div>
+                            <div class="fact-label">Core Tools</div>
                             <div class="chip-row">
                                 <span class="chip">Python</span>
                                 <span class="chip">R</span>
-                                <span class="chip">SQL</span>
+                                <span class="chip">MySQL</span>
                                 <span class="chip">Pandas</span>
+                                <span class="chip">NumPy</span>
                                 <span class="chip">Matplotlib</span>
-                                <span class="chip">Numpy</span>
+                                <span class="chip">Seaborn</span>
+                                <span class="chip">Tableau</span>
+                                <span class="chip">Power BI</span>
                             </div>
                         </div>
                         <div class="fact-card">
-                            <div class="fact-label">Soft Skill</div>
-                            <div class="fact-value">Curiosity for learning new things</div>
+                            <div class="fact-label">Soft Skills</div>
+                            <div class="fact-value">Curiosity & Problem Solving</div>
                             <div class="muted">
-                                I actively explore new tools, read documentation, and keep
-                                iterating on my projects based on feedback.
+                                I am self-motivated, enjoy learning independently, and constantly improve my projects
+                                through experimentation and research.
                             </div>
                         </div>
                         <div class="fact-card">
-                            <div class="fact-label">What I enjoy</div>
-                            <div class="fact-value">End-to-end problem solving</div>
-                            <div class="muted">
-                                From understanding the requirements to building the model,
-                                deploying it, and watching users interact with it.
-                            </div>
+                            <div class="fact-label">Languages</div>
+                            <div class="fact-value">English • Hindi</div>
                         </div>
                     </div>
                 </div>
@@ -1092,13 +1009,15 @@
                     <div class="skill-card">
                         <div class="skill-title">
                             <span class="skill-title-dot"></span>
-                            Data Toolbox
+                            Snapshot of My Data Toolbox
                         </div>
                         <ul class="skill-list">
-                            <li><strong>Data Collection:</strong> MySQL, Excel</li>
-                            <li><strong>Data Analysis:</strong> Python, R Programming</li>
-                            <li><strong>Visualization:</strong> Matplotlib, Numpy, Pandas</li>
-                            <li><strong>Other:</strong> Prompt Engineering, Flask, HTML</li>
+                            <li><strong>Data Science / GenAI:</strong> Prompt Engineering, Google Gemini API, Model Evaluation, Feature Engineering</li>
+                            <li><strong>Data Analysis:</strong> EDA, Data Cleaning, Data Processing, Statistical Analysis</li>
+                            <li><strong>Visualization:</strong> Matplotlib, Seaborn, Tableau, Power BI</li>
+                            <li><strong>Deployment:</strong> Flask, PythonAnywhere</li>
+                            <li><strong>Database:</strong> MySQL, SQL Query Optimization, Joins & Subqueries</li>
+                            <li><strong>Analytics Tools:</strong> Excel (Pivot Tables, VLOOKUP, Data Validation)</li>
                         </ul>
                     </div>
                 </div>
@@ -1109,49 +1028,88 @@
         <section id="skills">
             <div class="section-heading reveal">
                 <div class="section-kicker">Skills</div>
-                <h2 class="section-title">My Data & Technical Skillset</h2>
+                <h2 class="section-title">Technical & Analytical Skillset</h2>
                 <p class="section-subtitle">
-                    A mix of programming, statistics, and communication skills to build,
-                    explain, and deliver data-driven solutions.
+                    A blend of programming, machine learning, analytics, and communication skills to build and explain data-driven solutions.
                 </p>
             </div>
-            <div class="skills-grid">
-                <div class="skill-card reveal">
-                    <div class="skill-title">
-                        <span class="skill-title-dot"></span>
-                        Data Collection & Preparation
-                    </div>
-                    <ul class="skill-list">
-                        <li>MySQL for structured data</li>
-                        <li>Excel for quick analysis</li>
-                        <li>Cleaning & preprocessing datasets</li>
-                        <li>Handling missing and noisy data</li>
-                    </ul>
-                </div>
 
+            <div class="skills-grid">
                 <div class="skill-card reveal">
                     <div class="skill-title">
                         <span class="skill-title-dot"></span>
                         Programming & ML
                     </div>
                     <ul class="skill-list">
-                        <li>Python & R for analysis and modelling</li>
-                        <li>Linear Regression & Decision Trees</li>
-                        <li>Pandas & Numpy for feature engineering</li>
-                        <li>Building ML-backed Flask APIs</li>
+                        <li>Python, R, MySQL</li>
+                        <li>Linear Regression, DecisionTreeClassifier, K-Means</li>
+                        <li>Scikit-learn for model building</li>
+                        <li>Model evaluation & statistical modeling</li>
                     </ul>
                 </div>
 
                 <div class="skill-card reveal">
                     <div class="skill-title">
                         <span class="skill-title-dot"></span>
-                        Visualisation & Communication
+                        Data Analysis & Processing
                     </div>
                     <ul class="skill-list">
-                        <li>Matplotlib for charts</li>
-                        <li>Explaining insights in simple language</li>
-                        <li>Translating requirements into data features</li>
-                        <li>Delivering end-user friendly web apps</li>
+                        <li>Pandas & NumPy for feature engineering</li>
+                        <li>Exploratory Data Analysis (EDA)</li>
+                        <li>Data cleaning & preprocessing</li>
+                        <li>Data processing and statistical analysis</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-title">
+                        <span class="skill-title-dot"></span>
+                        Visualization & Business Insights
+                    </div>
+                    <ul class="skill-list">
+                        <li>Matplotlib & Seaborn for charts</li>
+                        <li>Tableau & Power BI dashboards</li>
+                        <li>Excel (Pivot Tables, VLOOKUP, Data Validation)</li>
+                        <li>Communicating insights to non-technical stakeholders</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-title">
+                        <span class="skill-title-dot"></span>
+                        GenAI & Applications
+                    </div>
+                    <ul class="skill-list">
+                        <li>Google Gemini API 2.5 Flash</li>
+                        <li>Prompt Engineering for structured outputs</li>
+                        <li>Integrating LLMs into web apps</li>
+                        <li>Designing AI-powered financial tools</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-title">
+                        <span class="skill-title-dot"></span>
+                        Deployment & Backend
+                    </div>
+                    <ul class="skill-list">
+                        <li>Flask-based ML and GenAI APIs</li>
+                        <li>PythonAnywhere deployment</li>
+                        <li>Building simple, user-friendly HTML UIs</li>
+                        <li>Structuring inputs for predictable model outputs</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-title">
+                        <span class="skill-title-dot"></span>
+                        Soft Skills
+                    </div>
+                    <ul class="skill-list">
+                        <li>Curiosity for Learning</li>
+                        <li>Problem Solving & Research Mindset</li>
+                        <li>Analytical Thinking & Attention to Detail</li>
+                        <li>Self-motivated & able to work independently</li>
                     </ul>
                 </div>
             </div>
@@ -1161,156 +1119,137 @@
         <section id="projects">
             <div class="section-heading reveal">
                 <div class="section-kicker">Projects</div>
-                <h2 class="section-title">End-to-End Data & ML Projects</h2>
+                <h2 class="section-title">End-to-End ML & GenAI Projects</h2>
                 <p class="section-subtitle">
-                    Each project includes a <span class="highlight">Live Demo</span> you can try and
-                    a <span class="highlight">Source Code</span> repository to review the implementation.
+                    Each project includes a live deployed app and source code, demonstrating my ability to go from idea to working solution.
                 </p>
             </div>
 
             <div class="project-grid">
                 <!-- Project 1 -->
                 <article class="project-card reveal">
-                    <div class="project-ribbon">Regression</div>
-                    <div class="project-inner">
-                        <div class="project-tag-row">
-                            <span>Taxi Fare Prediction</span>
-                            <span class="project-tag-pill">Flask App</span>
-                        </div>
-                        <h3 class="project-title">Taxi Fare Prediction using Linear Regression</h3>
-                        <div class="project-tech">
-                            Linear Regression • Flask • HTML • Pandas
-                        </div>
-                        <p class="project-desc">
-                            Predicts taxi fare based on distance traveled, number of passengers,
-                            time, and weekday. Built a regression model and deployed it as an
-                            interactive web app.
-                        </p>
-                        <div class="project-actions">
-                            <!-- Highlighted Live Demo button -->
-                            <a href="https://kartik1811.pythonanywhere.com/" target="_blank"
-                               rel="noopener noreferrer" class="btn btn-live">
-                                Live Demo
-                            </a>
-                            <!-- Source Code button -->
-                            <a href="https://github.com/Kartik-1811/TaxiFarePrediction-" target="_blank"
-                               rel="noopener noreferrer" class="btn btn-secondary">
-                                Source Code
-                            </a>
-                        </div>
+                    <div class="project-tag-row">
+                        <span>Taxi Fare Prediction</span>
+                        <span class="project-tag-pill">Regression • Flask</span>
+                    </div>
+                    <h3 class="project-title">Taxi Fare Prediction — ML Regression</h3>
+                    <div class="project-tech">
+                        Python • Pandas • Linear Regression • Flask
+                    </div>
+                    <p class="project-desc">
+                        Built a regression model to predict taxi fares based on distance, number of passengers,
+                        weekday, and time. Processed data with Pandas, implemented feature selection, and designed
+                        a Flask UI to collect user inputs and provide real-time predictions.
+                    </p>
+                    <div class="project-actions">
+                        <a href="https://kartik1811.pythonanywhere.com" target="_blank" class="btn-live">
+                            Live Demo
+                        </a>
+                        <a href="https://github.com/Kartik-1811/TaxiFarePrediction-" target="_blank" class="btn-secondary">
+                            Source Code
+                        </a>
                     </div>
                 </article>
 
                 <!-- Project 2 -->
                 <article class="project-card reveal">
-                    <div class="project-ribbon">Classification</div>
-                    <div class="project-inner">
-                        <div class="project-tag-row">
-                            <span>Employee Attrition</span>
-                            <span class="project-tag-pill">ML Model</span>
-                        </div>
-                        <h3 class="project-title">Employee Attrition Prediction</h3>
-                        <div class="project-tech">
-                            DecisionTreeClassifier • Flask • HTML • Pandas
-                        </div>
-                        <p class="project-desc">
-                            Predicts whether an employee is likely to stay or leave based on
-                            factors like age, salary, promotion, job satisfaction, and work accidents.
-                            Deployed as a simple, business-friendly web tool.
-                        </p>
-                        <div class="project-actions">
-                            <a href="https://kartik1805.pythonanywhere.com/" target="_blank"
-                               rel="noopener noreferrer" class="btn btn-live">
-                                Live Demo
-                            </a>
-                            <a href="https://github.com/Kartik-1811/EmployeeAttrition" target="_blank"
-                               rel="noopener noreferrer" class="btn btn-secondary">
-                                Source Code
-                            </a>
-                        </div>
+                    <div class="project-tag-row">
+                        <span>Employee Attrition</span>
+                        <span class="project-tag-pill">Classification • Flask</span>
+                    </div>
+                    <h3 class="project-title">Employee Attrition Prediction</h3>
+                    <div class="project-tech">
+                        Python • Pandas • DecisionTreeClassifier • Flask
+                    </div>
+                    <p class="project-desc">
+                        Developed a classification model to predict whether employees will stay or leave based on age,
+                        salary, promotions, job satisfaction, and accidents. Deployed with Flask to provide HR teams
+                        real-time predictions supporting better retention decisions.
+                    </p>
+                    <div class="project-actions">
+                        <a href="https://kartik1805.pythonanywhere.com" target="_blank" class="btn-live">
+                            Live Demo
+                        </a>
+                        <a href="https://github.com/Kartik-1811/EmployeeAttrition" target="_blank" class="btn-secondary">
+                            Source Code
+                        </a>
                     </div>
                 </article>
 
                 <!-- Project 3 -->
                 <article class="project-card reveal">
-                    <div class="project-ribbon">GenAI</div>
-                    <div class="project-inner">
-                        <div class="project-tag-row">
-                            <span>GenAI Financial Planner</span>
-                            <span class="project-tag-pill">AI App</span>
-                        </div>
-                        <h3 class="project-title">GenAI Financial Planner</h3>
-                        <div class="project-tech">
-                            Google Gemini 2.5 Flash • Flask • HTML
-                        </div>
-                        <p class="project-desc">
-                            Generates a personalised financial plan using Google Gemini based on
-                            age, income, risk level, and other inputs. Demonstrates integration of
-                            LLM APIs into a practical tool.
-                        </p>
-                        <div class="project-actions">
-                            <a href="https://kartik2004.pythonanywhere.com/" target="_blank"
-                               rel="noopener noreferrer" class="btn btn-live">
-                                Live Demo
-                            </a>
-                            <a href="https://github.com/Kartik-1811/FinancialPlanner" target="_blank"
-                               rel="noopener noreferrer" class="btn btn-secondary">
-                                Source Code
-                            </a>
-                        </div>
+                    <div class="project-tag-row">
+                        <span>GenAI Financial Planner</span>
+                        <span class="project-tag-pill">GenAI • Flask</span>
+                    </div>
+                    <h3 class="project-title">GenAI Financial Planner — LLM Integration</h3>
+                    <div class="project-tech">
+                        Google Gemini API 2.5 Flash • Flask • HTML
+                    </div>
+                    <p class="project-desc">
+                        Created a web app that generates a personalized financial plan based on age, income, and risk level.
+                        Integrated Google Gemini API to recommend strategies and deployed a Flask UI for user-friendly,
+                        dynamic responses, demonstrating practical LLM integration.
+                    </p>
+                    <div class="project-actions">
+                        <a href="https://kartik2004.pythonanywhere.com" target="_blank" class="btn-live">
+                            Live Demo
+                        </a>
+                        <a href="https://github.com/Kartik-1811/FinancialPlanner" target="_blank" class="btn-secondary">
+                            Source Code
+                        </a>
                     </div>
                 </article>
             </div>
         </section>
 
-        <!-- Education -->
+        <!-- Education & Certifications -->
         <section id="education">
             <div class="section-heading reveal">
-                <div class="section-kicker">Education</div>
-                <h2 class="section-title">Academic Background</h2>
-                <p class="section-subtitle">
-                    A strong foundation in commerce combined with practical, self-driven
-                    learning in data and machine learning.
-                </p>
+                <div class="section-kicker">Education & Certifications</div>
+                <h2 class="section-title">Academic Background & Training</h2>
             </div>
 
             <div class="edu-grid">
                 <div class="edu-card reveal">
-                    <div class="edu-title">Bachelors in Commerce</div>
+                    <div class="edu-title">Bachelor of Commerce (B.Com)</div>
                     <div class="edu-inst">
-                        Jalna Education Society R. G. Bagdia Arts, S. B. Lakhotia Commerce and
-                        R. Bezonji Science College, Jalna
+                        Jalna Education Society R. G. Bagdia Arts, S. B. Lakhotia Commerce and R. Bezonji Science College, Jalna
                     </div>
-                    <div class="edu-meta">
-                        CGPA: 7.62
-                    </div>
+                    <div class="edu-meta">Commerce foundation with strong business understanding</div>
                 </div>
 
                 <div class="edu-card reveal">
-                    <div class="edu-title">Higher Secondary Certificate (HSC)</div>
+                    <div class="edu-title">Data Science Course</div>
                     <div class="edu-inst">
-                        Jalna Education Society R. G. Bagdia Arts, S. B. Lakhotia Commerce and
-                        R. Bezonji Science College, Jalna
+                        Adhyayan IT Training and Placement Institute, Pune
                     </div>
+                    <div class="edu-meta">Focused on Data Science, Machine Learning & Data Analysis</div>
+                    <ul class="cert-list">
+                        <li>Data Science and Machine Learning</li>
+                        <li>Data Analyst</li>
+                    </ul>
                 </div>
 
                 <div class="edu-card reveal">
-                    <div class="edu-title">Secondary School Certificate (SSC)</div>
+                    <div class="edu-title">HSC & SSC</div>
                     <div class="edu-inst">
-                        Golden Jubilee School, Jalna
+                        HSC: Jalna Education Society R. G. Bagdia Arts, S. B. Lakhotia Commerce and R. Bezonji Science College, Jalna
+                    </div>
+                    <div class="edu-inst">
+                        SSC: Golden Jubilee School, Jalna
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Contact -->
+        <!-- Contact & Interests -->
         <section id="contact">
             <div class="section-heading reveal">
                 <div class="section-kicker">Contact</div>
-                <h2 class="section-title">Let’s build something with data</h2>
+                <h2 class="section-title">Let’s Build with Data</h2>
                 <p class="section-subtitle">
-                    I’m open to internships, full-time roles, and freelance opportunities in data
-                    science, analytics, and ML.
+                    Open to internships, full-time roles, and projects in data science, analytics, and ML/AI-based applications.
                 </p>
             </div>
 
@@ -1319,23 +1258,26 @@
                     <div class="muted">Contact details</div>
                     <div class="contact-row">
                         <div class="contact-item">
-    <div>
-        <div class="contact-label">Email</div>
-        <div class="contact-value">kartikmbkukdeja18@gmail.com</div>
-    </div>
-    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kartikmbkukdeja18@gmail.com"
-       target="_blank" rel="noopener noreferrer"
-       class="contact-link-btn">
-        Email
+                            <div>
+                                <div class="contact-label">Email</div>
+                                <div class="contact-value">
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kartikmbkukdeja18@gmail.com" target="_blank">
+        kartikmbkukdeja18@gmail.com
     </a>
 </div>
 
-
+                            </div>
+                            <a href="mailto:kartikmbkukdeja18@gmail.com" class="contact-link-btn">
+                                Email
+                            </a>
+                        </div>
 
                         <div class="contact-item">
                             <div>
                                 <div class="contact-label">Phone</div>
-                                <div class="contact-value">+91 80100 96145</div>
+                                <div class="contact-value">
+                                    <a href="tel:+918010096145">+91 80100 96145</a>
+                                </div>
                             </div>
                             <a href="tel:+918010096145" class="contact-link-btn">
                                 Call
@@ -1345,11 +1287,13 @@
                         <div class="contact-item">
                             <div>
                                 <div class="contact-label">LinkedIn</div>
-                                <div class="contact-value">/in/kartik-kukdeja-810a15221</div>
+                                <div class="contact-value">
+                                    <a href="https://www.linkedin.com/in/kartik-kukdeja-810a15221" target="_blank">
+                                        /in/kartik-kukdeja-810a15221
+                                    </a>
+                                </div>
                             </div>
-                            <a href="https://www.linkedin.com/in/kartik-kukdeja-810a15221"
-                               target="_blank" rel="noopener noreferrer"
-                               class="contact-link-btn">
+                            <a href="https://www.linkedin.com/in/kartik-kukdeja-810a15221" target="_blank" class="contact-link-btn">
                                 Open
                             </a>
                         </div>
@@ -1357,28 +1301,26 @@
                         <div class="contact-item">
                             <div>
                                 <div class="contact-label">GitHub</div>
-                                <div class="contact-value">github.com/Kartik-1811</div>
+                                <div class="contact-value">
+                                    <a href="https://github.com/Kartik-1811" target="_blank">github.com/Kartik-1811</a>
+                                </div>
                             </div>
-                            <a href="https://github.com/Kartik-1811" target="_blank"
-                               rel="noopener noreferrer" class="contact-link-btn">
+                            <a href="https://github.com/Kartik-1811" target="_blank" class="contact-link-btn">
                                 Open
                             </a>
                         </div>
                     </div>
-
-                    <p class="contact-note">
-                        I respond best to messages that clearly describe the problem, dataset,
-                        and the kind of impact you’re aiming for. Happy to collaborate and learn.
-                    </p>
                 </div>
 
                 <div class="contact-mini reveal">
-                    <strong>Why consider me as a fresher?</strong>
+                    <strong>Interests & Focus Areas</strong>
                     <ul>
-                        <li>Hands-on ML projects with working live demos.</li>
-                        <li>Comfortable with Python, R, SQL, and visualisation tools.</li>
-                        <li>Curious, quick learner, and ready to adapt to your stack.</li>
-                        <li>Excited to contribute to real-world data products from day one.</li>
+                        <li>Machine Learning & Predictive Modelling</li>
+                        <li>Financial Analytics & AI Applications</li>
+                        <li>Data Visualization & Storytelling</li>
+                        <li>Business Analytics & EDA</li>
+                        <li>Dashboarding & Reporting</li>
+                        <li>Data-Driven Decision Making</li>
                     </ul>
                 </div>
             </div>
@@ -1391,69 +1333,60 @@
             <div>© <span id="year"></span> Kartik Kukdeja. All rights reserved.</div>
             <div class="footer-links">
                 <a href="#hero">Back to top</a>
-                <span>•</span>
-                <a href="mailto:kartikmbkukdeja18@gmail.com">Email</a>
-                <span>•</span>
-                <a href="https://www.linkedin.com/in/kartik-kukdeja-810a15221" target="_blank" rel="noopener noreferrer">
-                    LinkedIn
-                </a>
             </div>
         </div>
     </footer>
 </div>
 
 <script>
-    // Typed text effect for hero
-    const typedText = document.getElementById("typed-text");
+    // Typed text effect
+    const typedElement = document.getElementById("typed-line");
     const phrases = [
-        "Python • R • SQL • Pandas • Numpy",
-        "Building ML-backed Flask web apps",
-        "Turning raw data into clear insights"
+        "Python • R • SQL • Pandas • NumPy",
+        "Exploratory Data Analysis (EDA) • Data Cleaning",
+        "Machine Learning • Regression • Classification",
+        "Tableau • Power BI • Data Visualization",
+        "Building ML & GenAI-powered Flask web apps"
     ];
-    let phraseIndex = 0;
-    let charIndex = 0;
+    let pIndex = 0;
+    let cIndex = 0;
     let isDeleting = false;
 
     function typeLoop() {
-        const current = phrases[phraseIndex];
+        const current = phrases[pIndex];
         if (!isDeleting) {
-            charIndex++;
-            if (charIndex >= current.length + 4) {
+            cIndex++;
+            if (cIndex >= current.length + 4) {
                 isDeleting = true;
             }
         } else {
-            charIndex--;
-            if (charIndex <= 0) {
+            cIndex--;
+            if (cIndex <= 0) {
                 isDeleting = false;
-                phraseIndex = (phraseIndex + 1) % phrases.length;
+                pIndex = (pIndex + 1) % phrases.length;
             }
         }
-        typedText.textContent = current.slice(0, Math.max(charIndex, 0));
+        typedElement.textContent = current.slice(0, Math.max(cIndex, 0));
         const speed = isDeleting ? 60 : 95;
         setTimeout(typeLoop, speed);
     }
-
-    if (typedText) {
-        typeLoop();
-    }
+    if (typedElement) typeLoop();
 
     // Reveal on scroll
-    const revealElements = document.querySelectorAll(".reveal");
-
+    const revealEls = document.querySelectorAll(".reveal");
     function handleReveal() {
         const trigger = window.innerHeight * 0.85;
-        revealElements.forEach(el => {
+        revealEls.forEach(el => {
             const rect = el.getBoundingClientRect();
             if (rect.top < trigger) {
                 el.classList.add("active");
             }
         });
     }
-
     window.addEventListener("scroll", handleReveal);
     window.addEventListener("load", handleReveal);
 
-    // Set year in footer
+    // Footer year
     document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 </body>
